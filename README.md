@@ -1,12 +1,6 @@
 # Interactive 3D Solar System Simulation (WebGL)
 
-A browser-based 3D Solar System simulation built with **WebGL**, **GLSL ES**, **JavaScript**, and **HTML5 Canvas** for **Fundamentals of Computer Graphics (BCS501)**.
-
-**Author:** Thejasvi Krishna B  
-**USN:** 1DT24CS306 | **Section:** CSE -5F  
-**Faculty:** Prof. Sanjay Das, Assistant Professor, Dept. of CSE  
-**Institution:** Dayananda Sagar Academy of Technology & Management (Autonomous Under VTU)  
-**Academic Year:** 2026–27
+A browser-based 3D Solar System simulation built with **WebGL**, **GLSL ES**, **JavaScript**, and **HTML5 Canvas** 
 
 ## Features
 - Parametric 3D UV spheres for the Sun and seven planets (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Neptune)
